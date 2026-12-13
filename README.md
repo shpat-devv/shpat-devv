@@ -77,12 +77,12 @@ I enjoy turning ideas into functional applications while exploring different asp
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=shpat_devv&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shpat_devv&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
+  <img src="https://streak-stats.demolab.com?user=shpat_devv&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
 </p>
 
 ---
@@ -91,8 +91,8 @@ I enjoy turning ideas into functional applications while exploring different asp
 
 I'm always open to connecting with developers, exchanging knowledge, collaborating on interesting projects, and exploring new opportunities.
 
-- 💼 LinkedIn: [Your LinkedIn Profile](YOUR_LINKEDIN_URL)
-- 📧 Email: [Your Email](mailto:YOUR_EMAIL)
+- 💼 LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/in/shpat-d-7a164734b/))
+- 📧 Email: [Your Email](mailto:info@shpatdev.ch)
 
 ---
 
