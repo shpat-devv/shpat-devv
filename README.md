@@ -68,9 +68,8 @@ I enjoy turning ideas into functional applications while exploring different asp
 
 <!-- Replace these placeholders with your actual repositories. -->
 
-- **[Project Name](YOUR_REPOSITORY_LINK)** — Full-stack application built with ASP.NET Core, Angular, and SQL Server.
-- **[Project Name](YOUR_REPOSITORY_LINK)** — Application showcasing backend development, REST APIs, and database integration.
-- **[Project Name](YOUR_REPOSITORY_LINK)** — Project demonstrating frontend development, UI design, and modern web technologies.
+- **[Dalco]((https://github.com/shpat-devv/dalco_backend))** — Full-stack application built with ASP.NET Core, Angular, and SQL Server.
+- **[Filtero]([YOUR_REPOSITORY_LINK](https://github.com/shpat-devv/Filtero))** — Application showcasing backend development, REST APIs, and database integration.
 
 ---
 
