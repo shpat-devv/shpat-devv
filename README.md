@@ -62,17 +62,6 @@ My primary focus is **full-stack development with the .NET ecosystem and Angular
 
 ---
 
-## 🚀 Featured Projects
-
-I enjoy turning ideas into functional applications while exploring different aspects of full-stack development.
-
-<!-- Replace these placeholders with your actual repositories. -->
-
-- **[Dalco]((https://github.com/shpat-devv/dalco_backend))** — Full-stack application built with ASP.NET Core, Angular, and SQL Server.
-- **[Filtero]([YOUR_REPOSITORY_LINK](https://github.com/shpat-devv/Filtero))** — Application showcasing backend development, REST APIs, and database integration.
-
----
-
 ## 📊 GitHub Statistics
 
 <p align="center">
